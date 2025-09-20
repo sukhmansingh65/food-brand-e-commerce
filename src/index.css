@@ -1,0 +1,14 @@
+
+@import "tailwindcss";
+
+
+.outfit-text {
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400; 
+  font-style: normal;
+}
+
+@theme{
+  --color-primary:#4b0082
+}
